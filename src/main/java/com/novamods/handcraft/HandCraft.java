@@ -23,7 +23,7 @@ public class HandCraft {
     public static final DeferredRegister<BlockEntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, ID);
 
     public static final RegistryObject<Block> CHOPPING_BLOCK = BLOCKS.register("chopping_block",
-            () -> new ChoppingBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG).noOcclusion()));
+                        () -> new ChoppingBlock(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS).noOcclusion()));
     public static final RegistryObject<Item> CHOPPING_ITEM = ITEMS.register("chopping_block",
             () -> new BlockItem(CHOPPING_BLOCK.get(), new Item.Properties()));
     public static final RegistryObject<BlockEntityType<ChoppingBlockEntity>> CHOPPING_ENTITY = ENTITIES.register("chopping_block",
